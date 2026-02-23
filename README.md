@@ -1,32 +1,39 @@
-🏭 Factory Management System
-Desafio técnico para a Projedata. Este sistema gerencia a produção de uma fábrica, otimizando a fabricação de produtos com base no maior valor de venda para maximizar o lucro.
+# 🏭 Factory Management System
 
-🚀 Tecnologias Utilizadas
-Back-end: Java 21, Spring Boot 3, Spring Data JPA, H2 Database (Banco em memória).
+Technical challenge developed for **Projedata**. This system manages a factory's production, optimizing the manufacturing of products based on the highest sales value to maximize profit.
 
-Front-end: Vue.js 3 (Vite), Vue Router, Axios.
+🚀 **Core Technologies:**
+- **Back-end:** Java 21, Spring Boot 3, Spring Data JPA, H2 Database (In-memory).
+- **Front-end:** Vue.js 3 (Vite), Vue Router, Axios.
+- **Testing:** JUnit 5 and Mockito for production logic validation.
 
-Testes: JUnit 5 e Mockito para garantir a lógica de produção.
+⚙️ How to Run
 
-🛠️ Como Executar
 1. Back-end
-Bash
-cd factory-backend
+Navigate to the "factory-backend" folder and run:
 ./mvnw spring-boot:run
-A API estará disponível em: http://localhost:8080.
+The API will be available at: http://localhost:8080
 
-Para rodar os testes unitários: ./mvnw test.
+To run unit tests:
+./mvnw test
 
 2. Front-end
-Bash
-cd factory-frontend
+Navigate to the factory-frontend folder and run:
+
 npm install
 npm run dev
-Acesse: http://localhost:5173.
+Access the application at: http://localhost:5173
 
-💡 Funcionalidades
-CRUD de Insumos: Cadastro, edição e exclusão de matérias-primas.
+🛠 Features
+Raw Materials CRUD: Registration, editing, and deletion of industrial inputs.
 
-CRUD de Produtos: Gerenciamento de produtos e sua composição.
+Products CRUD: Management of products and their specific compositions (Bill of Materials).
 
-Algoritmo de Otimização: Sugere a produção ideal baseada no estoque disponível e priorizando itens de maior valor unitário.
+💡 Production Optimization Algorithm: Suggests the ideal production plan based on current stock, prioritizing items with higher unit sales value to solve resource conflicts.
+
+📝 Business Rules
+The system follows Clean Code principles.
+
+All variables, methods, and documentation are in English.
+
+The optimization logic ensures that if two products require the same material, the one with the higher price is prioritized.
